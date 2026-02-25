@@ -1,0 +1,11 @@
+{
+  "name": "claude-statusline",
+  "version": "1.0.0",
+  "description": "Minimal statusline for Claude Code showing model name and context window usage",
+  "author": {
+    "name": "Niko Salonen"
+  },
+  "repository": "https://github.com/nicosalonen/claude-statusline",
+  "license": "MIT",
+  "keywords": ["statusline", "prompt", "context", "model"]
+}
